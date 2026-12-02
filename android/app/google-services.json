@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "649850237577",
+    "project_id": "conversor-moedas-ads",
+    "storage_bucket": "conversor-moedas-ads.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649850237577:android:baf66327cc9fa10dd68c58",
+        "android_client_info": {
+          "package_name": "com.example.conversor_de_moedas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBP3vIwnJbkGq7lT9YYS0Xvayu3pq_W0s4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
